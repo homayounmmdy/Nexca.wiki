@@ -1,5 +1,3 @@
-# Hooks
-
 In this wiki, we will explain each of the rebuild hooks available in Nexca.
 
 ## useFetch
