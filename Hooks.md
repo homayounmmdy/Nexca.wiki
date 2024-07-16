@@ -41,3 +41,27 @@ const post = useSinglePost();
 // To read data from the post
 <h1>{post.title}</h1>
 ```
+## useReadText
+The `useReadText` hook is used to read a given text using the browser's speech synthesis capability. It provides functionality to start and stop the reading process. This hook takes one parameter:
+
+* **text**: The text to be read aloud.
+
+The hook maintains a state `isSpeaking` to indicate whether the text is currently being read. It returns three values:
+1. **isSpeaking**: A boolean indicating if the text is being read.
+2. **handleReadText**: A function to start reading the text.
+3. **handleStopReading**: A function to stop reading the text.
+
+```javascript
+import { useReadText } from './useReadText';
+
+const ExampleComponent = () => {
+  const { isSpeaking, handleReadText, handleStopReading } = useReadText('Hello, this is a sample text.');
+
+  return (
+    <div>
+      <button onClick={handleReadText} disabled={isSpeaking}>Read Text</button>
+      <button onClick={handleStopReading} disabled={!isSpeaking}>Stop Reading</button>
+    </div>
+  );
+};
+```
