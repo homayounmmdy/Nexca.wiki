@@ -1,1 +1,1 @@
-Welcome to the Admin wiki!
+HI welcome to Nexca wiki where we explain each part step by step to run the project for yourself
