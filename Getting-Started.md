@@ -1,5 +1,3 @@
-# Getting Started
-
 ### Prerequisites
 Before you begin, ensure you have met the following requirements:
 - Node.js version 18.17.0 or above
