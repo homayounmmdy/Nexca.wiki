@@ -20,7 +20,7 @@ Nexca offers a seamless way for users to share ideas, messages, and feedback whi
 
 ## User-Friendly Contact Page
 
-Nexca's contact page, available at [nexca.vercel.app/contacts](https://nexca.vercel.app/contacts), allows users to easily share their thoughts.
+Nexca's contact page, available at [nexca.vercel.app/contacts](https://nexca.vercel.app/contacts ), allows users to easily share their thoughts.
 
 The simple and intuitive form ensures that messages whether ideas, questions, or feedback are delivered effortlessly. This feature helps businesses prioritize user engagement and build stronger connections.
 
@@ -29,7 +29,7 @@ The simple and intuitive form ensures that messages whether ideas, questions, or
 
 ## Admin Dashboard for Feedback Management
 
-Administrators can access all user messages through the admin portal at [nexca.vercel.app/admin/contacts](https://nexca.vercel.app/admin/contacts). This centralized dashboard makes it easy to browse, categorize, and respond to feedback.
+Administrators can access all user messages through the admin portal at [nexca.vercel.app/admin/contacts](https://nexca.vercel.app/admin/contacts ). This centralized dashboard makes it easy to browse, categorize, and respond to feedback.
 
 - **Organize**: Sort and categorize feedback by type, priority, and status  
 - **Respond**: Reply directly to users from within the dashboard  
@@ -54,4 +54,3 @@ By organizing user inputs effectively, administrators can address concerns, impl
 ## Setting New Standards
 
 Nexca's approach sets a new standard for user engagement and platform improvement. By creating this seamless feedback loop, Nexca ensures continuous evolution based on real user needs rather than assumptions.
-```
